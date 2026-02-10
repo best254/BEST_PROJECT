@@ -1,0 +1,5 @@
+Type,Amount,Note/Sender,Time/Date
+Sale,100,Test sale,N/A
+Sale,200.0,cash,2026-01-23T19:21:24.823527
+Expense,50,Test expense,N/A
+M-PESA,150,PAUL OKECH,2026-01-23 18:31

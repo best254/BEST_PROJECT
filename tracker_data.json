@@ -1,0 +1,26 @@
+{
+  "sales": [
+    {
+      "amount": 100,
+      "note": "Test sale"
+    },
+    {
+      "amount": 200.0,
+      "note": "cash",
+      "time": "2026-01-23T19:21:24.823527"
+    }
+  ],
+  "expenses": [
+    {
+      "amount": 50,
+      "note": "Test expense"
+    }
+  ],
+  "mpesa": [
+    {
+      "amount": 150,
+      "sender": "PAUL OKECH",
+      "date": "2026-01-23 18:31"
+    }
+  ]
+}
